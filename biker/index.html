@@ -1,1 +1,73 @@
-Pobre Programador Preto
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biker</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; overflow: hidden; }
+    #app { width: 100%; height: 100%; }
+    canvas { display: block; }
+    #hud {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      right: 16px;
+      pointer-events: none;
+      font-family: 'JetBrains Mono', monospace;
+      color: #fff;
+      text-shadow: 0 0 8px #000, 0 0 16px #000;
+      z-index: 10;
+    }
+    .hud-row { display: flex; justify-content: space-between; gap: 16px; }
+    .hud-panel { background: rgba(0,0,0,0.45); padding: 8px 16px; border-radius: 8px; backdrop-filter: blur(4px); }
+    .hud-label { font-size: 11px; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.05em; }
+    .hud-value { font-size: 24px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .hud-center { position: absolute; top: 16px; left: 50%; transform: translateX(-50%); }
+    .hud-message { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; background: rgba(0,0,0,0.8); padding: 24px 48px; border-radius: 12px; display: none; }
+    .hud-message.visible { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translate(-50%, -50%) scale(0.95); } to { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+    .hud-message-title { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+    .hud-message-sub { font-size: 14px; opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <div id="hud">
+    <div class="hud-row">
+      <div class="hud-panel">
+        <div class="hud-label">Speed</div>
+        <div class="hud-value" id="speedValue">0</div>
+        <div class="hud-label">km/h</div>
+      </div>
+      <div class="hud-center">
+        <div class="hud-panel">
+          <div class="hud-label">Time</div>
+          <div class="hud-value" id="timerValue">0:00.000</div>
+        </div>
+      </div>
+      <div class="hud-panel" style="margin-left: auto;">
+        <div class="hud-label">Checkpoint</div>
+        <div class="hud-value" id="checkpointValue">0 / 0</div>
+      </div>
+    </div>
+    <div class="hud-message" id="messageBox">
+      <div class="hud-message-title" id="messageTitle"></div>
+      <div class="hud-message-sub" id="messageSub"></div>
+    </div>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.165/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.165/examples/jsm/",
+      "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js",
+      "simplex-noise": "https://cdn.jsdelivr.net/npm/simplex-noise@4.0.3/dist/esm/simplex-noise.js"
+    }
+  }
+  </script>
+  <script type="module" src="/biker/src/main.js"></script>
+</body>
+</html>
