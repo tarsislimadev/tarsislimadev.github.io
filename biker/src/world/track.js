@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { CONFIG } from '../../config.js';
+import { CONFIG } from '../config.js';
 
 export class Track {
   constructor(terrain) {

@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { CONFIG } from '../../config.js';
+import { CONFIG } from '../config.js';
 
 export function createLighting(scene) {
   const ambient = new THREE.AmbientLight(0xffffff, 0.45);

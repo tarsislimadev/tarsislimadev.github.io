@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import * as CANNON from 'cannon-es';
-import { CONFIG } from '../../config.js';
+import { CONFIG } from '../config.js';
 
 export class BalanceController {
   constructor() {
