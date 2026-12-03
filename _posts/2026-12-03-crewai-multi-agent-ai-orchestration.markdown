@@ -1,6 +1,6 @@
 ---
 layout: post
-title: CrewAI: Multi-Agent AI Orchestration
+title: "CrewAI: Multi-Agent AI Orchestration"
 date: 2026-12-03 14:00:00 -0300
 categories: ai agents crewai
 ---
