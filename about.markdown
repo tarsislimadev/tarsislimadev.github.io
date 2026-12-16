@@ -28,8 +28,8 @@ I believe knowledge grows when it’s shared. This blog is my way of documenting
 ## Connect With Me
 
 You can find me across the web:
+- Youtube: [@tarsislimadev](https://www.youtube.com/@tarsislimadev)
 - GitHub: [@tarsislimadev](https://github.com/tarsislimadev)
-- Twitter/X: [@tarsislimadev](https://twitter.com/tarsislimadev)
 - LinkedIn: [Tarsis Lima](https://www.linkedin.com/in/tarsislimadev)
 
 ---
