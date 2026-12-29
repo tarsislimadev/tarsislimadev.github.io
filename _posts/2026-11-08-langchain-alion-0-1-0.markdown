@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"langchain-alion 0.1.0\""
+title: "langchain-alion 0.1.0"
 date: 2026-11-08 18:03:46 +0000
 categories: news technology
 ---

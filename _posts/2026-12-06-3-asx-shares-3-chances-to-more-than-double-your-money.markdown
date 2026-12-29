@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"3 ASX shares, 3 chances to more than double your money\""
+title: "3 ASX shares, 3 chances to more than double your money"
 date: 2026-12-06 21:15:00 +0000
 categories: news technology
 ---

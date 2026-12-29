@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Texas’ Steve Sarkisian Reveals Donald Trump Issue Before Tennessee Game\""
+title: "Texas’ Steve Sarkisian Reveals Donald Trump Issue Before Tennessee Game"
 date: 2026-09-24 21:07:39 +0000
 categories: news technology
 ---

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"TSMC to build base dies for Nvidia’s custom HBM chips\""
+title: "TSMC to build base dies for Nvidia’s custom HBM chips"
 date: 2026-10-18 15:12:13 +0000
 categories: news technology
 ---

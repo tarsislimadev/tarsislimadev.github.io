@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"There are no \\\"rogue\\\" AI agents\""
+title: "There are no rogue AI agents"
 date: 2026-09-27 16:19:46 +0000
 categories: news technology
 ---

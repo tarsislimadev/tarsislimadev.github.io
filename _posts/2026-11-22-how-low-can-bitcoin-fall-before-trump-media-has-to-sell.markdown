@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"How Low Can Bitcoin Fall Before Trump Media Has to Sell?\""
+title: "How Low Can Bitcoin Fall Before Trump Media Has to Sell?"
 date: 2026-11-22 19:43:33 +0000
 categories: news technology
 ---

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"The author of ‘The Anxious Generation’ shares 2 tips for parents figuring out their kids' screen time\""
+title: "The author of ‘The Anxious Generation’ shares 2 tips for parents figuring out their kids' screen time"
 date: 2026-11-29 20:40:26 +0000
 categories: news technology
 ---

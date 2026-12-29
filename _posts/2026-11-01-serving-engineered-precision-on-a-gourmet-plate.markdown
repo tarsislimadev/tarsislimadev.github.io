@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Serving engineered precision on a gourmet plate\""
+title: "Serving engineered precision on a gourmet plate"
 date: 2026-11-01 17:39:01 +0000
 categories: news technology
 ---

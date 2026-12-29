@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Unending wait for the promised long-term profitability\""
+title: "Unending wait for the promised long-term profitability"
 date: 2026-12-20 17:27:25 +0000
 categories: news technology
 ---

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Nifty-500: Motilal Oswal on which sectors led in Q2, how smallcaps performed and what risks remain\""
+title: "Nifty-500: Motilal Oswal on which sectors led in Q2, how smallcaps performed and what risks remain"
 date: 2026-12-14 04:13:37 +0000
 categories: news technology
 ---

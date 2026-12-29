@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"inMusic Opens MPC Hardware to Developers Through New Creator Lab\""
+title: "inMusic Opens MPC Hardware to Developers Through New Creator Lab"
 date: 2026-11-15 17:46:35 +0000
 categories: news technology
 ---

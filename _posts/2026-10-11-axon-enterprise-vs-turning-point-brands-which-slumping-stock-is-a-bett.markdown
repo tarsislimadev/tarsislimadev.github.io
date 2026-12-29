@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Axon Enterprise vs. Turning Point Brands: Which Slumping Stock Is a Better Rebound Candidate Right Now?\""
+title: "Axon Enterprise vs. Turning Point Brands: Which Slumping Stock Is a Better Rebound Candidate Right Now?"
 date: 2026-10-11 17:11:38 +0000
 categories: news technology
 ---
